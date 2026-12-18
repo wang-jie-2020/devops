@@ -1,0 +1,3 @@
+# 容器数据目录不入库
+dockers/docker-mysql/db/
+dockers/docker-redis/data/

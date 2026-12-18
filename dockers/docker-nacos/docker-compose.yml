@@ -3,7 +3,7 @@ services:
   nacos:
     image: nacos/nacos-server:v2.2.2
     container_name: nacos
-    restart: always
+    restart: unless-stopped
     ports:
       # web 界面访问端口
       - 8848:8848

@@ -2,7 +2,7 @@ version: '3.1'
 services:
   gitlab-runner:
     build: environment # 指定Dockerfile文件来进行构建（或者直接使用镜像名）
-    restart: always  
+    restart: unless-stopped  
     container_name: gitlab-runner-docker 
     privileged: true  
     volumes:

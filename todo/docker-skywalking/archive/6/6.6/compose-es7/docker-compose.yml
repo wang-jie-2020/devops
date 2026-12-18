@@ -19,7 +19,7 @@ services:
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:7.5.0
     container_name: elasticsearch
-    restart: always
+    restart: unless-stopped
     ports:
       - 9200:9200
     environment:
@@ -37,7 +37,7 @@ services:
       - elasticsearch
     links:
       - elasticsearch
-    restart: always
+    restart: unless-stopped
     ports:
       - 11800:11800
       - 12800:12800
@@ -51,7 +51,7 @@ services:
       - oap
     links:
       - oap
-    restart: always
+    restart: unless-stopped
     ports:
       - 8080:8080
     environment:

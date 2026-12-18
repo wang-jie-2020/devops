@@ -2,7 +2,7 @@ version: '3.1'
 services:
   gitlab-runner:
     image: gitlab/gitlab-runner:v11.1.0
-    restart: always  
+    restart: unless-stopped  
     container_name: gitlab-runner 
     privileged: true  # 以管理员的身份进行
     volumes:
